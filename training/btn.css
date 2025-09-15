@@ -1,0 +1,16 @@
+.btn{
+     border:none;
+     padding: 14px 40px;
+     border-radius: 10px;
+     font-weight: 700;
+}
+.btn-green{
+    background-color: green;
+    color: white;
+    border: 1px solid darkgreen;
+}
+.btn-red{
+    background-color: red;
+    color: white;
+    border: 1px solid darkred;
+}

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>District clone</title>
+     <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet"
+  />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+</head>
+<style>
+    *{
+        margin:0;
+        padding:0;
+        font-family:'Inter';
+    }
+    header{
+        position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .container{
+        display:flex; 
+        left:15px;
+        top:10px;
+        width:100px;
+        position: relative;
+    }
+    .logo{
+      filter:invert(1);
+    }
+    .icon{
+        position: relative;
+        left:47px;
+        color:violet;
+        top:22px;
+       
+    }
+    #city{   
+        position: relative;             
+        font-size: 20px;
+        left:48px;
+        color:black;
+        top:11px;
+        
+       
+    }
+    #state{
+        position: relative;
+        font-size:small;
+        left: 48px;
+        color:gray;
+        top:12px;
+        
+    }
+     .content{
+        position: relative;
+        display:flex;
+        align-items: center;
+        justify-items: center;
+        left:90px;
+        gap:40px;
+        font-family:Georgia, 'Times New Roman', Times, serif;
+    }
+    .search-bar{
+        position: relative;
+        display:flex;
+        left: 100px;
+        border-radius: 11px;
+        padding: 20px;
+        size: 300vw;
+    }
+     .sicon{
+        position: relative;
+        left: 30px;
+        top:1px;
+        color:violet;
+        
+    }
+     .user{
+        position: relative;
+        display:flex;
+        color:lightgray;
+        font-size:xx-large;
+        left:101px;
+        top:12px;
+    }
+
+    footer{
+        background-color: #1e1e20;
+        height:300px;
+        align-items: center;
+        justify-content: space-between;
+        gap:40px;
+        padding:60px;
+        display: flex;
+        top:100px;
+        position: relative;
+    }
+     a {
+        text-decoration: none;
+        color : white;  
+    }
+
+    #second {
+        display: flex;
+        gap : 15px;
+    }
+    #third{
+        border-radius: 10px
+    }
+    .pstyle{
+        color: lightgray;
+        position: relative;
+        left:-40px;
+    }
+    .section {
+  padding: 24px;
+  
+}
+
+.section h2 {
+  margin-bottom: 20px;
+}
+.scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 16px;
+}
+
+.card, .poster {
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  min-width: 200px;
+  text-align: center;
+}
+
+.card img, .poster img {
+  width: 100%;
+  display: block;
+}
+</style>
+<body>
+    
+        <header>    
+        </div>
+     <div class="container">
+        <div class="logo"> 
+        <img src="https://b.zmtcdn.com/data/edition_assets/17466982242413.svg" style="left:20px; top:10px; width:100px; position: relative;">
+        </div>
+        <div class="icon"> 
+            <i class="fa-solid fa-location-dot"></i> 
+        </div>
+         <div class="location"> 
+             <p id="city">Gurugram</p>
+             <p id="state">Haryana</p>
+         </div> 
+         <div class="content">
+            <p style="position: relative;color:purple;background-color: rgb(188, 206, 251);border-radius: 12px; font-family: Georgia, 'Times New Roman', Times, serif;">For you</p> 
+            <p style="font-family: Georgia, 'Times New Roman', Times, serif;">Dining</p>
+            <p style="font-family: Georgia, 'Times New Roman', Times, serif;">Events</p>
+            <p style="font-family: Georgia, 'Times New Roman', Times, serif;">Movies</p>
+            <p style="font-family: Georgia, 'Times New Roman', Times, serif;">Activities</p>
+
+         </div>
+         <div class="search-bar">
+            <div class="sicon">
+              <i class="fa-solid fa-magnifying-glass"></i></div>
+            <input class="search" type="search" placeholder="        Search for events, movies and restaurent"  >
+         </div>
+         <div class="user">
+        <i class="fa-solid fa-circle-user"></i>
+         </div>
+         </header>
+          <section class="section">
+    <h2>Happening this week</h2>
+    <div class="scroll-container" id="events">
+      <div class="card">
+        <img src="https://media.insider.in/image/upload/c_crop,g_custom/v1750670980/egeyhgzhv6n4kkhfbhwk.jpg" alt="event" width="300px" height="400px">
+        <p style="position: relative; color: sienna;">26 AUG-26 SEP,6AM</p>
+        <p style="position: relative; color: black; font-weight: bold;">Squad Goals:Golf Workshop with</p>
+        <p style="position: relative; color: black; font-weight: bold;">ZEN Golf Range & Academy</p>
+        <p style="position: relative; color:gray;">$1400 onwards</p>
+      </div>
+      <div class="card">
+        <img src="https://media.insider.in/image/upload/c_crop,g_custom/v1753257944/d7keptdcml9rls18l8nw.png" alt="event" width="300px" height="400px">
+        <p style="position: relative; color: sienna;">26 AUG-26 SEP,7AM</p>
+        <p style="position: relative; color: black; font-weight: bolder;">Paramotoring at SkyThrill</p>
+        <p style="position: relative; color: black;">SkyThrill Paragliding Gurgaon NCR,Gurugram</p>
+        <p style="position: relative; color:gray;">$1499 onwards</p>
+      </div>
+      <div class="card">
+        <img src="https://media.insider.in/image/upload/c_crop,g_custom/v1753346754/xj2q2ggqn6akgq9xrusm.png" alt="event" width="300px" height="400px">
+        <p style="position: relative; color: sienna;">26 AUG-26 SEP,9AM</p>
+        <p style="position: relative; color: black; font-weight: bolder;">BouldBox</p>
+        <p style="position: relative; color: black;">BouldBox - Climbing Centre,Delhi/NCR</p>
+        <p style="position: relative; color:gray;">$800 onwards</p>
+      </div>
+      <div class="card">
+        <img src="https://media.insider.in/image/upload/c_crop,g_custom/v1754549776/s3zvpe7bgovl7sdskd64.png" alt="event" width="300px" height="400px">
+        <p style="position: relative; color: sienna;">26 AUG-26 SEP,10AM</p>
+        <p style="position: relative; color: black; font-weight: bolder;">Kids PlayZone: The Funny Mouse</p>
+        <p style="position: relative; color: black;">The funny Mouse|Play Area,Gurugram</p>
+        <p style="position: relative; color:gray;">$800 onwards</p>
+      </div>
+    </div>
+    <h2>Top Hindi Movies</h2>
+    <div class="scroll-container">
+      <div class="poster">
+        <img src="https://cdn.district.in/movies-assets/images/cinema/WAR2-Poster-05-(ENG)-dd259800-7d8b-11f0-a04d-a9abeee7b589.jpg" alt="movie" width="300px" height="400px">
+        <p style="position: relative; color: black; font-weight: bolder;">War2</p>
+        <p style="position: relative; color: gray;">UA+16|Hindi</p>
+      </div>
+      <div class="poster">
+        <img src="https://cdn.district.in/movies-assets/images/cinema/3_Mahavatar-Narsimha_Poster-dac9c310-6ac6-11f0-8b19-eb709a172fc8.jpg" alt="movie" width="300px" height="400px">
+        <p style="position: relative; color: black; font-weight: bolder;">Mahavatar Narsimha</p>
+        <p style="position: relative; color: gray;">UA+13|Hindi</p>
+      </div>
+      <div class="poster">
+        <img src="https://cdn.district.in/movies-assets/images/cinema/coolie-the-power-house-c0dde860-7466-11f0-9b57-a9dda541a3eb.jpg" alt="movie" width="300px" height="400px">
+        <p style="position: relative; color: black; font-weight: bolder;">Coolie: The Power House</p>
+        <p style="position: relative; color: gray;">A|Hindi</p>
+      </div>
+      <div class="poster">
+        <img src="https://cdn.district.in/movies-assets/images/cinema/Saiyaara-posger-c93aede0-60a8-11f0-a47d-892349f87030.jpg" alt="movie" width="300px" height="400px">
+        <p style="position: relative; color: black; font-weight: bolder;">Saiyaara</p>
+        <p style="position: relative; color: gray;">UA+16|Hindi</p>
+      </div>
+    </div>
+  </section>
+           <footer>
+            <div id="first">;
+                <img src=" https://b.zmtcdn.com/data/edition_assets/17466982242413.svg" width="150">
+            </div>
+            <div id="second">
+                <a href="">Terms&condition</a>
+                <a href="">Privacy Policy</a>
+                <a href="">Contact Us</a>
+                <a href="">List your events</a>
+            </div>
+            <div id="third">
+                <img src="C:\Users\agraw\OneDrive\Desktop\img download.svg" alt="Download App" width="100" height="100">
+                <div>
+                    <p style>Scan to download the app</p>
+                </div>
+            </div>
+        </footer>
+</body>
+</html>
